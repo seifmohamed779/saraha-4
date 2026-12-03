@@ -1,0 +1,8 @@
+How to send emails from the application?
+by download node mailer to my application and allow BE to send email automatically and use to confirm email,OTP,password reset
+How to send OTPs via email?
+generate it by randomInt and define min ,max number it can be and send it in email
+How to store OTPs in Redis?
+we can store BY set
+How to set an expiration time?
+ in the redis we can use set and define {expire} as EX
